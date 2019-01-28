@@ -11,4 +11,4 @@
 * include - some public headers; not well set up
 * src - source code
 * test - tests
-- utils - all other misc. files: crosscompilation configs etc.
+* utils - all other misc. files: crosscompilation configs etc.

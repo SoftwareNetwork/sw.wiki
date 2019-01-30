@@ -1,6 +1,7 @@
 # Software Network Wiki
 
 * [Quick Start Guide](https://github.com/SoftwareNetwork/sw/wiki/Quick-Start)
+* [Command Line Reference](https://github.com/SoftwareNetwork/sw/wiki/Command-Line-Reference)
 * [F.A.Q.](https://github.com/SoftwareNetwork/sw/wiki/F.A.Q.)
 * [History](https://github.com/SoftwareNetwork/sw/wiki/History)
 * [About](https://github.com/SoftwareNetwork/sw/wiki/About)

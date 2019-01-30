@@ -1,2 +1,14 @@
 # Software Network Wiki
 
+* [Quick Start Guide](https://github.com/SoftwareNetwork/sw/wiki/Quick-Start)
+* [F.A.Q.](https://github.com/SoftwareNetwork/sw/wiki/F.A.Q.)
+* [History](https://github.com/SoftwareNetwork/sw/wiki/History)
+* [About](https://github.com/SoftwareNetwork/sw/wiki/About)
+
+## Overview
+
+Software Network is a project dedicated to better software management.
+
+Originally started as a package manager to C/C++ languages based on CMake build system ([CPPAN](https://github.com/cppan/cppan)), it is evolved to independent set of tools and libraries.
+
+Main client tool is called `sw`. Whole project also may be called as SW. Pronounce it as you like: `[ˈsôftˌwe(ə)r]` or `[sw]` or `[sv]`.

@@ -12,7 +12,7 @@ Current secondary frontend is `cppan` YAML frontend used in first version of the
 
 ### sw
 
-_HINT:_ run `sw create project` to force sw to create first config for you.
+_HINT:_ run `sw create project` to force sw to create first config and generate an IDE project for you.
 
 To start your first build configuration, create a file called `sw.cpp`.
 
@@ -21,9 +21,12 @@ To start your first build configuration, create a file called `sw.cpp`.
 // function accepts current Solution
 void build(Solution &s)
 {
+    // add non copyable target to Solution of type Executable with name 'mytarget'
     auto &t = s.addTarget<Executable>("mytarget");
-    t += "src/main.cpp";
+    t += "src/main.cpp"; // add our first source file
 }
 ```
+
+SW uses the latest current standard available - C++17.
 
 ### cppan

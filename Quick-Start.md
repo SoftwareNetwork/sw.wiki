@@ -10,6 +10,8 @@ It is possible to use different frontends to describe build.
 Main frontend is called `sw` as well as the program and uses C++ code directly.
 Current secondary frontend is `cppan` YAML frontend used in first version of the program.
 
+## Frontends
+
 ### sw
 
 _HINT:_ run `sw create project` to force sw to create first config and generate an IDE project for you.

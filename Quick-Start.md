@@ -6,7 +6,7 @@ Each Solution is responsible for exactly one configuration.
 SW uses multipass approach if it needs to build more than one solution.
 (Unlike CMake that is telled which options go to what configuration during single pass.)
 
-It is possible to use different frontends to do that.
+It is possible to use different frontends to describe build.
 Main frontend is called `sw` as well as the program and uses C++ code directly.
 Current secondary frontend is `cppan` YAML frontend used in first version of the program.
 

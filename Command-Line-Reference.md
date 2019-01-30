@@ -52,6 +52,9 @@ SUBCOMMANDS:
   Type "client.exe <subcommand> -help" to get more help on a specific subcommand
 
 OPTIONS:
+
+General options:
+
   -G=<string>                                  - Generator
   -compiler=<string>                           - Set compiler
   -configuration=<string>                      - Set build configuration
@@ -63,7 +66,6 @@ OPTIONS:
   -explain-outdated                            - Explain outdated commands
   -explain-outdated-full                       - Explain outdated commands with more info
   -fetch                                       - Fetch files in process
-  -help                                        - Display available options (-help-hidden for more)
   -host-cygwin                                 - When on cygwin, allow it as host
   -ignore-source-files-errors                  - Useful for debugging
   -j=<int>                                     - Number of jobs
@@ -94,7 +96,12 @@ OPTIONS:
   -trace                                       - Trace output
   -use-file-monitor                            -
   -verbose                                     - Verbose output
-  -version                                     - Display the version of this program
   -win-md                                      - Set /MD build
   -win-mt                                      - Set /MT build
+
+Generic Options:
+
+  -help                                        - Display available options (-help-hidden for more)
+  -help-list                                   - Display list of available options (-help-list-hidden for more)
+  -version                                     - Display the version of this program
 ```

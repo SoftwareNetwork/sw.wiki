@@ -1,5 +1,3 @@
-# History
-
 ## CPPAN or SW v1
 
 Idea was formed during years of work with CMake, different projects, porting things to different OSs.

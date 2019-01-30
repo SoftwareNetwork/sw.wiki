@@ -1,9 +1,29 @@
-SW uses configuration files to describe build process.
+SW uses configuration files to describe build process (Build).
+
+Build contains several solutions (Solution).
+Each Solution is responsible for exactly one configuration.
+
+SW uses multipass approach if it needs to build more than one solution.
+(Unlike CMake that is telled which options go to what configuration during single pass.)
 
 It is possible to use different frontends to do that.
-Main frontend is also called `sw` and uses C++ code directly.
+Main frontend is called `sw` as well as the program and uses C++ code directly.
 Current secondary frontend is `cppan` YAML frontend used in first version of the program.
 
 ### sw
+
+_HINT:_ run `sw create project` to force sw to create first config for you.
+
+To start your first build configuration, create a file called `sw.cpp`.
+
+```
+// this is our 'main' build function signature
+// function accepts current Solution
+void build(Solution &s)
+{
+    auto &t = s.addTarget<Executable>("mytarget");
+    t += "src/main.cpp";
+}
+```
 
 ### cppan

@@ -7,7 +7,7 @@ Software Network is a project dedicated to better software management.
 Originally started as a package manager to C/C++ languages based on CMake build system ([CPPAN](https://github.com/cppan/cppan)), it is evolved to independent set of tools and libraries.
 CPPAN or v1 was a playground where different ideas were studied and checked.
 
-Main user tool is called `sw`. Whole project also may be called as SW. Pronounce it as you like: software (`[ˈsôftˌwe(ə)r]`) or `[sw]` or `[sv]`.
+Main user tool is called `sw`. Whole project also may be called as SW. Pronounce it as you like: `[software]` or `[sw]` or `[sv]`.
 
 ## Useful links
 

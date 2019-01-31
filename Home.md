@@ -13,7 +13,7 @@ Main user tool is called `sw`. Whole project also may be called as SW. Pronounce
 
 * Website - https://software-network.org/
 * Download client - https://software-network.org/client/
-* [Quick Start Guide](https://github.com/SoftwareNetwork/sw/wiki/Quick-Start)
+* [Quick Start](https://github.com/SoftwareNetwork/sw/wiki/Quick-Start)
 * [Command Line Reference](https://github.com/SoftwareNetwork/sw/wiki/Command-Line-Reference)
 * [F.A.Q.](https://github.com/SoftwareNetwork/sw/wiki/F.A.Q.)
 * [History](https://github.com/SoftwareNetwork/sw/wiki/History)

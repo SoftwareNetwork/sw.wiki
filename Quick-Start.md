@@ -1,7 +1,7 @@
 # Package Management
 
 SW uses packages paths to uniquely identify projects on the web.
-The scheme is similar to Java packages.
+Project path is similar to Java packages. Version is appended to it.
 
 `org.username.path.to.project.target-version`
 

@@ -3,18 +3,20 @@
 SW uses packages paths to uniquely identify projects on the web.
 The scheme is similar to Java packages.
 
-`org.user.path.to.project.target-version`
+`org.username.path.to.project.target-version`
 
 It contains:
-1. Namespace
-2. User name
-3. Path to target
+1. Namespace: `org`
+2. User name: `username`
+3. Path to target: `path.to.project.target`
 
 Allowed namespaces are:
 * `org` - organiation's public projects with open (free) software license.
 * `com` - organiation's projects with commercial license.
 * `pub` - user's public projects.
 * `pvt` - user's private projects.
+
+`version` - is a **semver-like** version.
 
 # Build process
 

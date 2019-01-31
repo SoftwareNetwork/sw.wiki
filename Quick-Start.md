@@ -77,10 +77,18 @@ Run `sw build` to perform build or `sw generate` to generate IDE project.
 To provide control on properies visibility, one might use following target members:
 ```
 t.Private += ...; // equals to t += ...;
-t.Protected += ...; // available only for current project members
-t.Public += ...; // available for all downstream users
-t.Inheritance += 
+t.Protected += ...; // available only for this target and current project members
+t.Public += ...; // available for this target and all downstream users
+t.Inheritance += ...; // available only for all downstream users
 ```
+
+Underlying implementation uses three bits to describe inheritance.
+
+* 1 - This target T
+* 2 - This project P (excluding T)
+* 3 - All other projects A (excluding P and T)
+
+This gives 7 different inheritance modes (excluding 000) and you could use them all!
 
 ### More than one configuration
 

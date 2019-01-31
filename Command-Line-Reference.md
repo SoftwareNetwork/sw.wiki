@@ -4,6 +4,11 @@
 
 Build current project.
 
+To get build and dependencies graphs, run:
+```
+sw -print-graph build
+```
+
 ## sw generate
 
 Generate IDE project.

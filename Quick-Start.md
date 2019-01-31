@@ -1,7 +1,19 @@
+# Package
+
+SW uses packages paths to uniquely identify projects on the web.
+
+The scheme is similar to Java packages.
+
+`org.user.path.to.project.target-version`
+
+# Build process
+
 SW uses configuration files to describe build process (Build).
 
 Build contains several solutions (Solution).
 Each Solution is responsible for exactly one configuration. For example, x86+dll+Release or arm64+static+Debug (plus sign is used only for this document).
+
+Solution consists of targets, projects and directories. Each object might include any other object.
 
 SW uses multipass approach if it needs to build more than one solution.
 (Unlike CMake that is telled which options go to what configuration during single pass.)
@@ -32,9 +44,27 @@ void build(Solution &s)
 
 SW uses the latest current standard available - C++17.
 
+To control your build (add definitions, dependencies, link libraries) sw uses user-defined literals. For more help on this, see https://github.com/SoftwareNetwork/sw/blob/master/src/driver/cpp/suffix.h
+Examples:
+```
+t += "MY_DEFINITION"_def;
+t += "ws2_32.lib"_lib;
+t += "src"_idir;
+```
+
 Now create `src/main.cpp` file with contents you want.
 
 Run `sw build` to perform build or `sw generate` to generate IDE project.
+
+### Visibility
+
+To provide control on properies visibility, one might use following target members:
+```
+t.Private += ...; // equals to t += ...;
+t.Protected += ...; // available only for current project members
+t.Public += ...; // available for all downstream users
+t.Inheritance += 
+```
 
 ### More than one configuration
 

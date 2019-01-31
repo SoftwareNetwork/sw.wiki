@@ -1,7 +1,7 @@
 SW uses configuration files to describe build process (Build).
 
 Build contains several solutions (Solution).
-Each Solution is responsible for exactly one configuration.
+Each Solution is responsible for exactly one configuration. For example, x86+dll+Release or arm64+static+Debug (plus sign is used only for this document).
 
 SW uses multipass approach if it needs to build more than one solution.
 (Unlike CMake that is telled which options go to what configuration during single pass.)

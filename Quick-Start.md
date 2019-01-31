@@ -10,11 +10,11 @@ It is possible to use different frontends to describe build.
 Main frontend is called `sw` as well as the program and uses C++ code directly.
 Current secondary frontend is `cppan` YAML frontend used in first version of the program.
 
-## Frontends
+# Frontends
 
-### sw
+## sw
 
-_HINT:_ run `sw create project` to force sw to create first config and generate an IDE project for you.
+_HINT: run `sw create project` to force sw to create first config and generate an IDE project for you._
 
 To start your first build configuration, create a file called `sw.cpp`.
 
@@ -26,9 +26,45 @@ void build(Solution &s)
     // add non copyable target to Solution of type Executable with name 'mytarget'
     auto &t = s.addTarget<Executable>("mytarget");
     t += "src/main.cpp"; // add our first source file
+    // t += "dependency.path"_dep; // add needed dependency
 }
 ```
 
 SW uses the latest current standard available - C++17.
 
-### cppan
+Now create `src/main.cpp` file with contents you want.
+
+Run `sw build` to perform build or `sw generate` to generate IDE project.
+
+### More than one configuration
+
+To create additional configs you might add them on command line or write into configuration.
+Add following code to your `sw.cpp`:
+
+```
+// configure signature
+// Note that it accepts whole build, not a single solution!
+void configure(Build &b)
+{
+    auto &s1 = b.addSolution(); // add first solution
+    s1.Settings.Native.LibrariesType = LibraryType::Static;
+    s1.Settings.Native.ConfigurationType = ConfigurationType::ReleaseWithDebugInformation;
+
+    auto &s2 = b.addSolution(); // add first solution
+    s2.Settings.Native.LibrariesType = LibraryType::Shared;
+    s2.Settings.Native.ConfigurationType = ConfigurationType::Debug;
+
+    return;
+
+    // following code can be used for advanced toolchain configuration
+    if (b.isConfigSelected("cygwin2macos"))
+        b.loadModule("utils/cc/cygwin2macos.cpp").call<void(Solution&)>("configure", b);
+    else if (b.isConfigSelected("win2macos"))
+        b.loadModule("utils/cc/win2macos.cpp").call<void(Solution&)>("configure", b);
+}
+```
+
+In this function you could provide full custom toolchain to use (compilers, linkers, librarians etc.).
+Extended configs can be found here: https://github.com/SoftwareNetwork/sw/tree/master/utils/cc
+
+## cppan

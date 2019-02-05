@@ -15,8 +15,8 @@ It contains:
 3. Path to target: `path.to.project.target`
 
 Allowed namespaces are:
-* `org` - organiation's public projects with open (free) software license.
-* `com` - organiation's projects with commercial license.
+* `org` - organization's public projects with open (free) software license.
+* `com` - organization's projects with commercial license.
 * `pub` - user's public projects.
 * `pvt` - user's private projects.
 

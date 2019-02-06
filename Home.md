@@ -16,6 +16,7 @@ Main user tool is called `sw`. Whole project also may be called as SW. Pronounce
 * [Quick Start](https://github.com/SoftwareNetwork/sw/wiki/Quick-Start)
 * [Command Line Reference](https://github.com/SoftwareNetwork/sw/wiki/Command-Line-Reference)
 * [Publish a project](https://github.com/SoftwareNetwork/sw/wiki/Publish)
+* Why SW? Check out its [Features](https://github.com/SoftwareNetwork/sw/wiki/Features)
 * [F.A.Q.](https://github.com/SoftwareNetwork/sw/wiki/F.A.Q.)
 * [History](https://github.com/SoftwareNetwork/sw/wiki/History)
 * [About](https://github.com/SoftwareNetwork/sw/wiki/About)

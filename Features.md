@@ -1,3 +1,11 @@
+SW goals:
+
+* Reliability.
+* Correctness.
+* Robustness.
+* Scalability.
+* Performance. This one is provided by C++.
+
 SW features:
 
 * Build System is integrated with Package Manager in one program. This allows us to have more information on both ends. User does not need any external tools except sw itself.

@@ -2,6 +2,7 @@ SW goals:
 
 * Reliability.
 * Correctness.
+* Repeatability.
 * Robustness.
 * Scalability.
 * Performance. This one is provided by C++.

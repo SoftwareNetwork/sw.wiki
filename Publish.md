@@ -5,6 +5,7 @@
 1. Set up source code repository.
 1. Upload project on some hosting.
 1. [Create an account](https://software-network.org/) and your [user token](https://software-network.org/u/tokens) on Software Network.
+1. [Create your first publisher](https://software-network.org/u/publishers).
 1. Add user token to SW settings. Run:
 `
 sw remote alter origin add token PUBLISHERNAME SECRETTOKEN

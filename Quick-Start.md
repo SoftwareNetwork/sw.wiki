@@ -60,7 +60,7 @@ void build(Solution &s)
 
 SW uses the latest current standard available - C++17.
 
-To control your build (add definitions, dependencies, link libraries) sw uses user-defined literals. For more help on this, see https://github.com/SoftwareNetwork/sw/blob/master/src/driver/cpp/suffix.h
+To control your build (add definitions, dependencies, link libraries) sw uses user-defined literals. For more help on this, see https://github.com/SoftwareNetwork/sw/blob/master/src/sw/driver/suffix.h
 Examples:
 ```
 t += "MY_DEFINITION"_def;
